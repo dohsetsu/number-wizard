@@ -1,8 +1,8 @@
 import random
 
 def play():
-    secret = random.randint(1, 20)
-    print("I'm thinking of a number between 1 and 20.")
+    secret = random.randint(1, 50)
+    print("I'm thinking of a number between 1 and 50.")
     while True:
         guess = input("Your guess: ")
         if not guess.isdigit():
